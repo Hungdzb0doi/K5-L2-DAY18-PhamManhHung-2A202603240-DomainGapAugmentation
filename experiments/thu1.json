@@ -1,0 +1,12 @@
+{
+  "note": "Trộn 30 ảnh thật với 200 ảnh mô phỏng (chưa augmentation) để xem có tăng AP50 person và AP50 chung không.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,29 @@
+{
+  "note": "Từ thu3, thêm mosaic và offline augmentation cho ảnh synth (đổi màu fda, blur/noise/jpeg, paste_person và paste_car) để giảm domain gap và bù lớp person.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.5,
+    "hsv_v": 0.4,
+    "translate": 0.1,
+    "scale": 0.4,
+    "mosaic": 0.8
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "blur": 1.0,
+    "noise": 12,
+    "jpeg": 35,
+    "paste_car": 2,
+    "paste_person": 3
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
